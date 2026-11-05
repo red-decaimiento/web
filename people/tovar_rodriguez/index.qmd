@@ -1,0 +1,32 @@
+---
+title: "Adriana Tovar Rodríguez"
+email: "a.tovar@creaf.cat"  
+namesort: "tovar_rodriguez"
+image: avatar_tovar_rodriguez.jpg
+page-layout: full
+about: 
+  id: person-profile
+  template: trestles
+  image-shape: round
+  image: avatar_tovar_rodriguez.jpg
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:a.tovar@creaf.cat
+    - text: "{{< ai orcid >}} ORCID"
+      href: https://orcid.org/0009-0008-1888-8470
+categories: [Gestión forestal, Modelización, Biodiversidad]
+person_type: 'investigadores'
+---
+ 
+<hr>
+
+:::{#person-profile}
+
+## Grupo de Investigación
+- [Ecosystem Modelling Facility](https://emf.creaf.cat/)
+
+## Institución
+- CREAF
+
+:::

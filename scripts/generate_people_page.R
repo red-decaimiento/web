@@ -15,13 +15,13 @@ library(janitor)
 
 ################################################################################
 ## 1. Descargar los datos de Fillout -------------------------------------------
-file <- "/Users/ajpelu/Downloads/Fillout Solicitud Inscripción ReDeC results (1).csv"
+file <- "/Users/ajpelu/Downloads/Fillout Solicitud Inscripción ReDeC results.csv"
 respuestas_fillout <- read_csv(file = file) |> janitor::clean_names()
 
 ## filter by date 
 respuestas_fillout<- respuestas_fillout |>
   mutate(last_updated2 = as.POSIXct(strptime(last_updated, "%a %b %d %Y %H:%M:%S", tz = "GMT"))) |> 
-  filter(last_updated2 >= as.POSIXct("2026-08-01", tz = "GMT"))
+  filter(last_updated2 >= as.POSIXct("2026-09-14", tz = "GMT"))
 
 respuestas_fillout |> unique()
 

@@ -1,0 +1,34 @@
+---
+title: "Teresa Gimeno"
+email: "t.gimeno@creaf.uab.cat"  
+namesort: "gimeno_teresa"
+image: avatar_gimeno_teresa.jpg
+page-layout: full
+about: 
+  id: person-profile
+  template: trestles
+  image-shape: round
+  image: avatar_gimeno_teresa.jpg
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:t.gimeno@creaf.uab.cat
+    - text: "{{< ai orcid >}} ORCID"
+      href: https://orcid.org/0000-0002-1707-9291
+    - text: "{{< fa globe >}} Personal web"
+      href: https://www.creaf.cat/ca/sobre-nosaltres/la-nostra-gent/teresa-gimeno-chocarro
+categories: [Ecofisiología, Ecología de Suelos]
+person_type: 'investigadores'
+---
+ 
+<hr>
+
+:::{#person-profile}
+
+## Grupo de Investigación
+- [Ecophys](https://creaf-ecophys.github.io/EcoPhys-Webpage/)
+
+## Institución
+- Centre de Recerca en Ecologia y Aplicacions Forestals
+
+:::
