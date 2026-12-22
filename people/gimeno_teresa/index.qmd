@@ -17,7 +17,7 @@ about:
       href: https://orcid.org/0000-0002-1707-9291
     - text: "{{< fa globe >}} Personal web"
       href: https://www.creaf.cat/ca/sobre-nosaltres/la-nostra-gent/teresa-gimeno-chocarro
-categories: [Ecofisiología, Ecología de Suelos]
+categories: [Ecofisiología, Ecología de suelos]
 person_type: 'investigadores'
 ---
  
