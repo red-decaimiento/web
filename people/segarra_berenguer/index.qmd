@@ -1,0 +1,33 @@
+---
+title: "José Gabriel Segarra Berenguer"
+email: "segarraberenguer@gmail.com"  
+namesort: "segarra_berenguer"
+image: avatar_segarra_berenguer.jpg
+page-layout: full
+about: 
+  id: person-profile
+  template: trestles
+  image-shape: round
+  image: avatar_segarra_berenguer.jpg
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:segarraberenguer@gmail.com
+    - text: "{{< ai orcid >}} ORCID"
+      href: https://orcid.org/0009-0009-5794-9309
+categories: [Dinámica forestal, Ecología forestal, Modelización, Restauración, Teledetección]
+person_type: 'investigadores'
+---
+ 
+<hr>
+
+:::{#person-profile}
+
+## Grupo de Investigación
+- Departamento de Ecología
+
+## Institución
+- IES La Asunción (Elche)
+- Universidad de Alicante. Actualmente jubilado.
+
+:::
